@@ -1,6 +1,6 @@
 # Hola, soy Román Muñoz Soto (`Romanchuchi`)
 
-Técnico en **ASIX**, **AWS Certified Cloud Practitioner** y estudiante de la **Especialización en Cloud Computing** en el Institut TIC de Barcelona, con experiencia en administración de sistemas y soporte IT en entornos corporativos.
+Técnico en **ASIX/ASIR**, **AWS Certified Cloud Practitioner** y estudiante de la **Especialización en Cloud Computing** en el Institut TIC de Barcelona, con experiencia en administración de sistemas y soporte IT en entornos corporativos.
 
 ## Proyecto actual: Porfolio en AWS con Terraform
 - Infraestructura como código (IaC) para desplegar y gestionar mi porfolio personal en **AWS**.
